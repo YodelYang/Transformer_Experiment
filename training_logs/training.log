@@ -1,0 +1,147 @@
+2025-11-09 13:53:05 - root - INFO - [train.py:174] - Starting Transformer training process...
+2025-11-09 13:53:05 - root - INFO - [train.py:183] - Training configuration: {}
+2025-11-09 13:53:05 - root - INFO - [train.py:186] - Loading dataset...
+2025-11-09 13:53:06 - httpx - INFO - [_client.py:1025] - HTTP Request: HEAD https://huggingface.co/datasets/cnn_dailymail/resolve/main/README.md "HTTP/1.1 307 Temporary Redirect"
+2025-11-09 13:53:07 - httpx - INFO - [_client.py:1025] - HTTP Request: HEAD https://huggingface.co/datasets/abisee/cnn_dailymail/resolve/main/README.md "HTTP/1.1 307 Temporary Redirect"
+2025-11-09 13:53:07 - httpx - INFO - [_client.py:1025] - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/datasets/abisee/cnn_dailymail/96df5e686bee6baa90b8bee7c28b81fa3fa6223d/README.md "HTTP/1.1 200 OK"
+2025-11-09 13:53:08 - httpx - INFO - [_client.py:1025] - HTTP Request: HEAD https://huggingface.co/datasets/cnn_dailymail/resolve/96df5e686bee6baa90b8bee7c28b81fa3fa6223d/cnn_dailymail.py "HTTP/1.1 307 Temporary Redirect"
+2025-11-09 13:53:08 - httpx - INFO - [_client.py:1025] - HTTP Request: HEAD https://huggingface.co/datasets/abisee/cnn_dailymail/resolve/96df5e686bee6baa90b8bee7c28b81fa3fa6223d/cnn_dailymail.py "HTTP/1.1 404 Not Found"
+2025-11-09 13:53:09 - httpx - INFO - [_client.py:1025] - HTTP Request: HEAD https://s3.amazonaws.com/datasets.huggingface.co/datasets/datasets/cnn_dailymail/cnn_dailymail.py "HTTP/1.1 200 OK"
+2025-11-09 13:53:10 - httpx - INFO - [_client.py:1025] - HTTP Request: GET https://huggingface.co/api/datasets/cnn_dailymail/revision/96df5e686bee6baa90b8bee7c28b81fa3fa6223d "HTTP/1.1 307 Temporary Redirect"
+2025-11-09 13:53:10 - httpx - INFO - [_client.py:1025] - HTTP Request: GET https://huggingface.co/api/datasets/abisee/cnn_dailymail/revision/96df5e686bee6baa90b8bee7c28b81fa3fa6223d "HTTP/1.1 200 OK"
+2025-11-09 13:53:11 - httpx - INFO - [_client.py:1025] - HTTP Request: HEAD https://huggingface.co/datasets/cnn_dailymail/resolve/96df5e686bee6baa90b8bee7c28b81fa3fa6223d/.huggingface.yaml "HTTP/1.1 307 Temporary Redirect"
+2025-11-09 13:53:11 - httpx - INFO - [_client.py:1025] - HTTP Request: HEAD https://huggingface.co/datasets/abisee/cnn_dailymail/resolve/96df5e686bee6baa90b8bee7c28b81fa3fa6223d/.huggingface.yaml "HTTP/1.1 404 Not Found"
+2025-11-09 13:53:12 - httpx - INFO - [_client.py:1025] - HTTP Request: GET https://datasets-server.huggingface.co/info?dataset=cnn_dailymail "HTTP/1.1 404 Not Found"
+2025-11-09 13:53:13 - httpx - INFO - [_client.py:1025] - HTTP Request: GET https://huggingface.co/api/datasets/cnn_dailymail/tree/96df5e686bee6baa90b8bee7c28b81fa3fa6223d/1.0.0?recursive=true&expand=false "HTTP/1.1 307 Temporary Redirect"
+2025-11-09 13:53:13 - httpx - INFO - [_client.py:1025] - HTTP Request: GET https://huggingface.co/api/datasets/abisee/cnn_dailymail/tree/96df5e686bee6baa90b8bee7c28b81fa3fa6223d/1.0.0?recursive=true&expand=false "HTTP/1.1 200 OK"
+2025-11-09 13:53:14 - httpx - INFO - [_client.py:1025] - HTTP Request: GET https://huggingface.co/api/datasets/cnn_dailymail/tree/96df5e686bee6baa90b8bee7c28b81fa3fa6223d?recursive=false&expand=false "HTTP/1.1 307 Temporary Redirect"
+2025-11-09 13:53:14 - httpx - INFO - [_client.py:1025] - HTTP Request: GET https://huggingface.co/api/datasets/abisee/cnn_dailymail/tree/96df5e686bee6baa90b8bee7c28b81fa3fa6223d?recursive=false&expand=false "HTTP/1.1 200 OK"
+2025-11-09 13:53:15 - httpx - INFO - [_client.py:1025] - HTTP Request: HEAD https://huggingface.co/datasets/cnn_dailymail/resolve/96df5e686bee6baa90b8bee7c28b81fa3fa6223d/dataset_infos.json "HTTP/1.1 307 Temporary Redirect"
+2025-11-09 13:53:15 - httpx - INFO - [_client.py:1025] - HTTP Request: HEAD https://huggingface.co/datasets/abisee/cnn_dailymail/resolve/96df5e686bee6baa90b8bee7c28b81fa3fa6223d/dataset_infos.json "HTTP/1.1 404 Not Found"
+2025-11-09 13:53:16 - httpx - INFO - [_client.py:1025] - HTTP Request: GET https://huggingface.co/api/datasets/cnn_dailymail/tree/96df5e686bee6baa90b8bee7c28b81fa3fa6223d/3.0.0?recursive=true&expand=false "HTTP/1.1 307 Temporary Redirect"
+2025-11-09 13:53:16 - httpx - INFO - [_client.py:1025] - HTTP Request: GET https://huggingface.co/api/datasets/abisee/cnn_dailymail/tree/96df5e686bee6baa90b8bee7c28b81fa3fa6223d/3.0.0?recursive=true&expand=false "HTTP/1.1 200 OK"
+2025-11-09 13:53:21 - root - INFO - [train.py:213] - Dataset loaded: 12000 training samples, 3000 validation samples
+2025-11-09 13:53:21 - root - INFO - [train.py:214] - Vocabulary size: 30000, Pad token ID: 1
+2025-11-09 13:53:21 - root - INFO - [train.py:217] - Initializing Transformer model...
+2025-11-09 13:53:23 - root - INFO - [train.py:231] - Model initialized. Total trainable parameters: 12,475,696
+2025-11-09 13:53:25 - root - INFO - [train.py:238] - Optimizer: AdamW, Learning rate: 0.0003, Weight decay: 0.01
+2025-11-09 13:53:25 - root - INFO - [train.py:247] - Starting training for 20 epochs...
+2025-11-09 13:53:25 - root - INFO - [train.py:249] - Starting epoch 1/20
+2025-11-09 14:01:35 - root - INFO - [train.py:120] - Epoch 1 training completed. Average Loss: 7.0435
+2025-11-09 14:03:21 - root - INFO - [train.py:142] - Validation - Loss: 6.5729, Perplexity: 715.4258
+2025-11-09 14:03:21 - root - INFO - [train.py:271] - Best model saved with val loss: 6.5729 at epoch 1
+2025-11-09 14:03:22 - root - INFO - [train.py:167] - Training curves saved successfully.
+2025-11-09 14:03:22 - root - INFO - [train.py:277] - Epoch 1 completed - Train Loss: 7.0435, Val Loss: 6.5729, Val Perplexity: 715.4258
+2025-11-09 14:03:22 - root - INFO - [train.py:249] - Starting epoch 2/20
+2025-11-09 14:11:01 - root - INFO - [train.py:120] - Epoch 2 training completed. Average Loss: 6.3765
+2025-11-09 14:12:45 - root - INFO - [train.py:142] - Validation - Loss: 6.2901, Perplexity: 539.2322
+2025-11-09 14:12:45 - root - INFO - [train.py:271] - Best model saved with val loss: 6.2901 at epoch 2
+2025-11-09 14:12:46 - root - INFO - [train.py:167] - Training curves saved successfully.
+2025-11-09 14:12:46 - root - INFO - [train.py:277] - Epoch 2 completed - Train Loss: 6.3765, Val Loss: 6.2901, Val Perplexity: 539.2322
+2025-11-09 14:12:46 - root - INFO - [train.py:249] - Starting epoch 3/20
+2025-11-09 14:20:06 - root - INFO - [train.py:120] - Epoch 3 training completed. Average Loss: 6.0973
+2025-11-09 14:21:45 - root - INFO - [train.py:142] - Validation - Loss: 6.1372, Perplexity: 462.7392
+2025-11-09 14:21:45 - root - INFO - [train.py:271] - Best model saved with val loss: 6.1372 at epoch 3
+2025-11-09 14:21:46 - root - INFO - [train.py:167] - Training curves saved successfully.
+2025-11-09 14:21:46 - root - INFO - [train.py:277] - Epoch 3 completed - Train Loss: 6.0973, Val Loss: 6.1372, Val Perplexity: 462.7392
+2025-11-09 14:21:46 - root - INFO - [train.py:249] - Starting epoch 4/20
+2025-11-09 14:29:04 - root - INFO - [train.py:120] - Epoch 4 training completed. Average Loss: 5.8953
+2025-11-09 14:30:46 - root - INFO - [train.py:142] - Validation - Loss: 6.0118, Perplexity: 408.2203
+2025-11-09 14:30:46 - root - INFO - [train.py:271] - Best model saved with val loss: 6.0118 at epoch 4
+2025-11-09 14:30:47 - root - INFO - [train.py:167] - Training curves saved successfully.
+2025-11-09 14:30:47 - root - INFO - [train.py:277] - Epoch 4 completed - Train Loss: 5.8953, Val Loss: 6.0118, Val Perplexity: 408.2203
+2025-11-09 14:30:47 - root - INFO - [train.py:249] - Starting epoch 5/20
+2025-11-09 14:38:16 - root - INFO - [train.py:120] - Epoch 5 training completed. Average Loss: 5.7386
+2025-11-09 14:39:55 - root - INFO - [train.py:142] - Validation - Loss: 5.9513, Perplexity: 384.2650
+2025-11-09 14:39:56 - root - INFO - [train.py:271] - Best model saved with val loss: 5.9513 at epoch 5
+2025-11-09 14:39:56 - root - INFO - [train.py:167] - Training curves saved successfully.
+2025-11-09 14:39:56 - root - INFO - [train.py:277] - Epoch 5 completed - Train Loss: 5.7386, Val Loss: 5.9513, Val Perplexity: 384.2650
+2025-11-09 14:39:56 - root - INFO - [train.py:249] - Starting epoch 6/20
+2025-11-09 14:47:27 - root - INFO - [train.py:120] - Epoch 6 training completed. Average Loss: 5.6114
+2025-11-09 14:49:14 - root - INFO - [train.py:142] - Validation - Loss: 5.8795, Perplexity: 357.6177
+2025-11-09 14:49:14 - root - INFO - [train.py:271] - Best model saved with val loss: 5.8795 at epoch 6
+2025-11-09 14:49:15 - root - INFO - [train.py:167] - Training curves saved successfully.
+2025-11-09 14:49:15 - root - INFO - [train.py:277] - Epoch 6 completed - Train Loss: 5.6114, Val Loss: 5.8795, Val Perplexity: 357.6177
+2025-11-09 14:49:15 - root - INFO - [train.py:249] - Starting epoch 7/20
+2025-11-09 14:57:07 - root - INFO - [train.py:120] - Epoch 7 training completed. Average Loss: 5.4999
+2025-11-09 14:58:55 - root - INFO - [train.py:142] - Validation - Loss: 5.8536, Perplexity: 348.4769
+2025-11-09 14:58:56 - root - INFO - [train.py:271] - Best model saved with val loss: 5.8536 at epoch 7
+2025-11-09 14:58:56 - root - INFO - [train.py:167] - Training curves saved successfully.
+2025-11-09 14:58:56 - root - INFO - [train.py:277] - Epoch 7 completed - Train Loss: 5.4999, Val Loss: 5.8536, Val Perplexity: 348.4769
+2025-11-09 14:58:56 - root - INFO - [train.py:249] - Starting epoch 8/20
+2025-11-09 15:06:49 - root - INFO - [train.py:120] - Epoch 8 training completed. Average Loss: 5.4047
+2025-11-09 15:08:34 - root - INFO - [train.py:142] - Validation - Loss: 5.8334, Perplexity: 341.5238
+2025-11-09 15:08:34 - root - INFO - [train.py:271] - Best model saved with val loss: 5.8334 at epoch 8
+2025-11-09 15:08:35 - root - INFO - [train.py:167] - Training curves saved successfully.
+2025-11-09 15:08:35 - root - INFO - [train.py:277] - Epoch 8 completed - Train Loss: 5.4047, Val Loss: 5.8334, Val Perplexity: 341.5238
+2025-11-09 15:08:35 - root - INFO - [train.py:249] - Starting epoch 9/20
+2025-11-09 15:16:06 - root - INFO - [train.py:120] - Epoch 9 training completed. Average Loss: 5.3235
+2025-11-09 15:17:53 - root - INFO - [train.py:142] - Validation - Loss: 5.8027, Perplexity: 331.1789
+2025-11-09 15:17:53 - root - INFO - [train.py:271] - Best model saved with val loss: 5.8027 at epoch 9
+2025-11-09 15:17:54 - root - INFO - [train.py:167] - Training curves saved successfully.
+2025-11-09 15:17:54 - root - INFO - [train.py:277] - Epoch 9 completed - Train Loss: 5.3235, Val Loss: 5.8027, Val Perplexity: 331.1789
+2025-11-09 15:17:54 - root - INFO - [train.py:249] - Starting epoch 10/20
+2025-11-09 15:25:16 - root - INFO - [train.py:120] - Epoch 10 training completed. Average Loss: 5.2530
+2025-11-09 15:26:57 - root - INFO - [train.py:142] - Validation - Loss: 5.7870, Perplexity: 326.0371
+2025-11-09 15:26:57 - root - INFO - [train.py:271] - Best model saved with val loss: 5.7870 at epoch 10
+2025-11-09 15:26:58 - root - INFO - [train.py:167] - Training curves saved successfully.
+2025-11-09 15:26:58 - root - INFO - [train.py:277] - Epoch 10 completed - Train Loss: 5.2530, Val Loss: 5.7870, Val Perplexity: 326.0371
+2025-11-09 15:26:58 - root - INFO - [train.py:249] - Starting epoch 11/20
+2025-11-09 15:34:00 - root - INFO - [train.py:120] - Epoch 11 training completed. Average Loss: 5.1922
+2025-11-09 15:35:39 - root - INFO - [train.py:142] - Validation - Loss: 5.7815, Perplexity: 324.2456
+2025-11-09 15:35:40 - root - INFO - [train.py:271] - Best model saved with val loss: 5.7815 at epoch 11
+2025-11-09 15:35:40 - root - INFO - [train.py:167] - Training curves saved successfully.
+2025-11-09 15:35:40 - root - INFO - [train.py:277] - Epoch 11 completed - Train Loss: 5.1922, Val Loss: 5.7815, Val Perplexity: 324.2456
+2025-11-09 15:35:40 - root - INFO - [train.py:249] - Starting epoch 12/20
+2025-11-09 15:42:42 - root - INFO - [train.py:120] - Epoch 12 training completed. Average Loss: 5.1399
+2025-11-09 15:44:22 - root - INFO - [train.py:142] - Validation - Loss: 5.7795, Perplexity: 323.6129
+2025-11-09 15:44:22 - root - INFO - [train.py:271] - Best model saved with val loss: 5.7795 at epoch 12
+2025-11-09 15:44:23 - root - INFO - [train.py:167] - Training curves saved successfully.
+2025-11-09 15:44:23 - root - INFO - [train.py:277] - Epoch 12 completed - Train Loss: 5.1399, Val Loss: 5.7795, Val Perplexity: 323.6129
+2025-11-09 15:44:23 - root - INFO - [train.py:249] - Starting epoch 13/20
+2025-11-09 15:51:28 - root - INFO - [train.py:120] - Epoch 13 training completed. Average Loss: 5.0938
+2025-11-09 15:53:10 - root - INFO - [train.py:142] - Validation - Loss: 5.7761, Perplexity: 322.4871
+2025-11-09 15:53:11 - root - INFO - [train.py:271] - Best model saved with val loss: 5.7761 at epoch 13
+2025-11-09 15:53:11 - root - INFO - [train.py:167] - Training curves saved successfully.
+2025-11-09 15:53:11 - root - INFO - [train.py:277] - Epoch 13 completed - Train Loss: 5.0938, Val Loss: 5.7761, Val Perplexity: 322.4871
+2025-11-09 15:53:11 - root - INFO - [train.py:249] - Starting epoch 14/20
+2025-11-09 16:00:26 - root - INFO - [train.py:120] - Epoch 14 training completed. Average Loss: 5.0555
+2025-11-09 16:02:09 - root - INFO - [train.py:142] - Validation - Loss: 5.7711, Perplexity: 320.9061
+2025-11-09 16:02:10 - root - INFO - [train.py:271] - Best model saved with val loss: 5.7711 at epoch 14
+2025-11-09 16:02:10 - root - INFO - [train.py:167] - Training curves saved successfully.
+2025-11-09 16:02:10 - root - INFO - [train.py:277] - Epoch 14 completed - Train Loss: 5.0555, Val Loss: 5.7711, Val Perplexity: 320.9061
+2025-11-09 16:02:10 - root - INFO - [train.py:249] - Starting epoch 15/20
+2025-11-09 16:09:29 - root - INFO - [train.py:120] - Epoch 15 training completed. Average Loss: 5.0247
+2025-11-09 16:11:14 - root - INFO - [train.py:142] - Validation - Loss: 5.7654, Perplexity: 319.0675
+2025-11-09 16:11:15 - root - INFO - [train.py:271] - Best model saved with val loss: 5.7654 at epoch 15
+2025-11-09 16:11:15 - root - INFO - [train.py:167] - Training curves saved successfully.
+2025-11-09 16:11:15 - root - INFO - [train.py:277] - Epoch 15 completed - Train Loss: 5.0247, Val Loss: 5.7654, Val Perplexity: 319.0675
+2025-11-09 16:11:15 - root - INFO - [train.py:249] - Starting epoch 16/20
+2025-11-09 16:18:43 - root - INFO - [train.py:120] - Epoch 16 training completed. Average Loss: 4.9997
+2025-11-09 16:20:23 - root - INFO - [train.py:142] - Validation - Loss: 5.7711, Perplexity: 320.9011
+2025-11-09 16:20:23 - root - INFO - [train.py:167] - Training curves saved successfully.
+2025-11-09 16:20:23 - root - INFO - [train.py:277] - Epoch 16 completed - Train Loss: 4.9997, Val Loss: 5.7711, Val Perplexity: 320.9011
+2025-11-09 16:20:23 - root - INFO - [train.py:249] - Starting epoch 17/20
+2025-11-09 16:27:40 - root - INFO - [train.py:120] - Epoch 17 training completed. Average Loss: 4.9795
+2025-11-09 16:29:23 - root - INFO - [train.py:142] - Validation - Loss: 5.7652, Perplexity: 319.0064
+2025-11-09 16:29:24 - root - INFO - [train.py:271] - Best model saved with val loss: 5.7652 at epoch 17
+2025-11-09 16:29:26 - root - INFO - [train.py:167] - Training curves saved successfully.
+2025-11-09 16:29:26 - root - INFO - [train.py:277] - Epoch 17 completed - Train Loss: 4.9795, Val Loss: 5.7652, Val Perplexity: 319.0064
+2025-11-09 16:29:26 - root - INFO - [train.py:249] - Starting epoch 18/20
+2025-11-09 16:36:55 - root - INFO - [train.py:120] - Epoch 18 training completed. Average Loss: 4.9664
+2025-11-09 16:38:41 - root - INFO - [train.py:142] - Validation - Loss: 5.7609, Perplexity: 317.6488
+2025-11-09 16:38:42 - root - INFO - [train.py:271] - Best model saved with val loss: 5.7609 at epoch 18
+2025-11-09 16:38:42 - root - INFO - [train.py:167] - Training curves saved successfully.
+2025-11-09 16:38:42 - root - INFO - [train.py:277] - Epoch 18 completed - Train Loss: 4.9664, Val Loss: 5.7609, Val Perplexity: 317.6488
+2025-11-09 16:38:42 - root - INFO - [train.py:249] - Starting epoch 19/20
+2025-11-09 16:46:08 - root - INFO - [train.py:120] - Epoch 19 training completed. Average Loss: 4.9586
+2025-11-09 16:47:51 - root - INFO - [train.py:142] - Validation - Loss: 5.7640, Perplexity: 318.6126
+2025-11-09 16:47:52 - root - INFO - [train.py:167] - Training curves saved successfully.
+2025-11-09 16:47:52 - root - INFO - [train.py:277] - Epoch 19 completed - Train Loss: 4.9586, Val Loss: 5.7640, Val Perplexity: 318.6126
+2025-11-09 16:47:52 - root - INFO - [train.py:249] - Starting epoch 20/20
+2025-11-09 16:55:18 - root - INFO - [train.py:120] - Epoch 20 training completed. Average Loss: 4.9558
+2025-11-09 16:57:02 - root - INFO - [train.py:142] - Validation - Loss: 5.7622, Perplexity: 318.0318
+2025-11-09 16:57:03 - root - INFO - [train.py:167] - Training curves saved successfully.
+2025-11-09 16:57:03 - root - INFO - [train.py:277] - Epoch 20 completed - Train Loss: 4.9558, Val Loss: 5.7622, Val Perplexity: 318.0318
+2025-11-09 16:57:03 - root - INFO - [train.py:285] - Training completed successfully!
+2025-11-09 16:57:03 - root - INFO - [train.py:286] - Best validation loss: 5.7609
