@@ -16,10 +16,10 @@ class EncoderLayer(nn.Module):
         self.dropout = nn.Dropout(dropout)
 
     def forward(self, x, mask):
-        # 自注意力子层
+
         attn_output, _ = self.self_attn(x, x, x, mask)
         x = self.norm1(x + self.dropout(attn_output))
-        # 前馈网络子层
+
         ffn_output = self.ffn(x)
         x = self.norm2(x + self.dropout(ffn_output))
         return x
@@ -34,7 +34,7 @@ class Encoder(nn.Module):
         self.d_model = d_model
 
     def forward(self, x, mask):
-        # x: [batch_size, seq_len]
+
         x = self.embedding(x) * math.sqrt(self.d_model)
         x = self.dropout(self.pos_encoding(x))
         for layer in self.layers:

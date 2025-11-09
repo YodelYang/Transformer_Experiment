@@ -18,13 +18,13 @@ class DecoderLayer(nn.Module):
         self.dropout = nn.Dropout(dropout)
 
     def forward(self, x, enc_output, src_mask, tgt_mask):
-        # 自注意力（掩码）
+
         attn1, _ = self.self_attn(x, x, x, tgt_mask)
         x = self.norm1(x + self.dropout(attn1))
-        # 交叉注意力（与Encoder输出）
+
         attn2, _ = self.cross_attn(x, enc_output, enc_output, src_mask)
         x = self.norm2(x + self.dropout(attn2))
-        # 前馈网络
+
         ffn_output = self.ffn(x)
         x = self.norm3(x + self.dropout(ffn_output))
         return x
@@ -40,7 +40,7 @@ class Decoder(nn.Module):
         self.d_model = d_model
 
     def forward(self, x, enc_output, src_mask, tgt_mask):
-        # x: [batch_size, tgt_seq_len]
+
         x = self.embedding(x) * math.sqrt(self.d_model)
         x = self.dropout(self.pos_encoding(x))
         for layer in self.layers:
