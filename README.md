@@ -3,6 +3,8 @@
 ## 项目介绍
 本项目基于 PyTorch 手工搭建完整的 Encoder-Decoder Transformer 架构，用于小规模文本摘要任务（CNN/DailyMail 数据集子集）。实现了 Transformer 核心模块（多头自注意力、位置编码、残差连接+层归一化、位置wise前馈网络），并包含训练稳定性优化、实验可视化等功能，满足课程作业对模型搭建、开源规范、实验验证的全部要求。
 
+代码已开源至GitHub，仓库地址为https://github.com/YodelYang/Transformer_Experiment.git
+
 ## 环境准备
 ### 硬件要求
 - 显卡：单张 NVIDIA GPU（显存 ≥ 4GB，支持 CUDA 11.7+）
